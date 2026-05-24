@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #050505;
+  color: #f2f2f2;
+  overflow-x: hidden;
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 24px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 20;
+  background: rgba(5, 5, 5, 0.55);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo {
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.nav a {
+  color: #f2f2f2;
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  opacity: 0.75;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  opacity: 1;
+}
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+  background:
+    radial-gradient(circle at 70% 30%, rgba(120, 120, 120, 0.16), transparent 30%),
+    linear-gradient(135deg, #050505, #111111, #000000);
+}
+
+.grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.label {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #aaa;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: clamp(80px, 14vw, 190px);
+  line-height: 0.82;
+  letter-spacing: -8px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+.subtitle {
+  font-size: 24px;
+  color: #cfcfcf;
+  margin-bottom: 38px;
+}
+
+button {
+  padding: 16px 34px;
+  border: 1px solid #f2f2f2;
+  background: transparent;
+  color: #f2f2f2;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #f2f2f2;
+  color: #050505;
+}
+
+.section {
+  padding: 120px 50px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+h2 {
+  font-size: clamp(42px, 7vw, 100px);
+  line-height: 0.95;
+  letter-spacing: -4px;
+  max-width: 900px;
+}
+
+.section p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #c8c8c8;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 60px;
+}
+
+.card {
+  min-height: 280px;
+  padding: 34px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.01));
+  transition: 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255,255,255,0.45);
+  background: rgba(255,255,255,0.08);
+}
+
+.card span {
+  display: block;
+  color: #888;
+  margin-bottom: 70px;
+}
+
+.card h3 {
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.card p {
+  font-size: 16px;
+}
+
+.archive {
+  background:
+    linear-gradient(rgba(0,0,0,0.82), rgba(0,0,0,0.95)),
+    radial-gradient(circle at center, #222, #000);
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 60px;
+}
+
+.look {
+  height: 430px;
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: flex-end;
+  padding: 28px;
+  background:
+    linear-gradient(to top, rgba(0,0,0,0.9), transparent),
+    linear-gradient(135deg, #1a1a1a, #050505);
+  transition: 0.35s;
+}
+
+.look:hover {
+  transform: scale(1.03);
+  filter: brightness(1.25);
+}
+
+.look h3 {
+  font-size: 34px;
+  letter-spacing: -1px;
+}
+
+.final {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px;
+  background: #f2f2f2;
+  color: #050505;
+}
+
+.final h2 {
+  font-size: clamp(55px, 10vw, 140px);
+  max-width: 1100px;
+}
+
+.final p {
+  margin-top: 30px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 850px) {
+  .nav {
+    padding: 20px;
+  }
+
+  .nav nav {
+    display: none;
+  }
+
+  .hero,
+  .section,
+  .final {
+    padding-left: 24px;padding-right: 24px;
+  }
+
+  h1 {
+    letter-spacing: -4px;
+  }
+
+  .two-column,
+  .cards,
+  .archive-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .look {
+    height: 300px;
+  }
+}
